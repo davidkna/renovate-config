@@ -1,19 +1,12 @@
 {
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "extends": [
-        "config:recommended",
-        "docker:pinDigests", 
-        "helpers:pinGitHubActionDigests", 
-        ":configMigration", 
-        ":pinDevDependencies", 
-        "abandonments:recommended", 
-        "security:minimumReleaseAgeNpm", 
-        ":maintainLockFilesWeekly",
+        "config:best-practices",
         "security:openssf-scorecard",
         ":automergeBranch",
         ":semanticCommitType(build)"
     ],
-    "ignoredPresets": [
+    "ignorePresets": [
         ":dependencyDashboard",
         ":semanticPrefixFixDepsChoreOthers"
     ],
