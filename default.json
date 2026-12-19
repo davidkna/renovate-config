@@ -3,7 +3,7 @@
     "extends": [
         "config:best-practices",
         "security:openssf-scorecard",
-        ":automergeBranch",
+        ":automergeMinor",
         ":semanticCommitType(build)"
     ],
     "ignorePresets": [
@@ -12,6 +12,12 @@
     ],
     "timezone": "Europe/Berlin",
     "minimumReleaseAge": "4 days",
+    "minimumReleaseAgePackageManagerSync": true,
+    "cargo": {
+        "constraints": {
+          "rust": "1.100.0"
+        }
+    },
     "packageRules": [
         {
             "matchDatasources": [
